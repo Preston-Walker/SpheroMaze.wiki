@@ -19,8 +19,10 @@ Plug the USB cord from the webcam into the demo computer that you will be using 
 ### Launch the Program
 Open VS Code on the demo computer stored with the maze. Open the Sphero Maze folder and select the maze_main.py file (C:\Users\BYU Rental\Documents\GitHub\SpheroMaze\maze_main.py). Click on the arrow in the top right corner to run the python file. 
 
+Once the GUI is opened, any additional windows that are opened can be closed by clicking on the button used to open the window. (e.g. close the Maze Walls window by clicking the Maze Walls button again)
+
 ### Test the Camera
-Test the camera by selecting the live feed button. If you see the maze, everything is good and **you can close the window by clicking the Live Feed button again**. If it shows a live feed from the built in webcam (it shows your face) or the program crashes, you need to select a different camera. To change the camera, select the camera_main.py file, scroll to line 24, and set CAMERA_NUMBER to 0, 1, or 2. Typically I find that 0 is correct, but it has been other numbers before. Once the camera is changed, relaunch the maze_main.py file. 
+Test the camera by selecting the live feed button. If you see the maze, everything is good, and you can close the window by clicking the Live Feed button again. If it shows a live feed from the built in webcam (it shows your face) or the program crashes, you need to select a different camera. To change the camera, select the camera_main.py file, scroll to line 24, and set CAMERA_NUMBER to 0, 1, or 2. Typically I find that 0 is correct, but it has been other numbers before. Once the camera is changed, relaunch the maze_main.py file. 
 
 ### Set Maze corners
 In order for the program to know the bounds of the maze you need to select the 4 corners. To do so, click on the Corners button. Next select the outside edge of each of the corners of the maze. The window should automatically close when you are finished.
