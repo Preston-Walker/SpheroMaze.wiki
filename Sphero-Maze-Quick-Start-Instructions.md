@@ -12,16 +12,18 @@ Make sure the blue on the PVC is on the same side as the blue tape on the maze. 
 ![camera_mount](https://github.com/Preston-Walker/SpheroMaze/assets/99163918/40172860-2ea9-471b-8f46-224f6a8caad6)
 ### Place the Walls, Sphero and Endpoint in the Maze
 Make sure the red endpoint square, the blue Sphero ball, and the yellow maze walls are placed in the maze. All of these can be adjusted after the program is running, but they need to be in the box from the start to set the camera filters.
+### Connect the webcam
+Plug the USB cord from the webcam into the demo computer that you will be using to run the maze.
 
 ## Step 2: Configure the Program
 ### Launch the Program
-Open VS Code on the demo computer stored with the maze. Open the Sphero Maze folder and select the maze_main.py file. Click on the arrow in the top right corner to run the python file. 
+Open VS Code on the demo computer stored with the maze. Open the Sphero Maze folder and select the maze_main.py file (C:\Users\BYU Rental\Documents\GitHub\SpheroMaze\maze_main.py). Click on the arrow in the top right corner to run the python file. 
 
 ### Test the Camera
-Test the camera by selecting the live feed button. If you see the maze, everything is good and you can close the window by clicking the Live Feed button again. If it shows a live feed from the built in webcam (it shows your face) or the program crashes, you need to select a different camera. To change the camera, select the camera_main.py file, scroll to line 24, and set CAMERA_NUMBER to 0, 1, or 2. Typically I find that 0 is correct, but it has been other numbers before. Once the camera is changed, relaunch the maze_main.py file. 
+Test the camera by selecting the live feed button. If you see the maze, everything is good and **you can close the window by clicking the Live Feed button again**. If it shows a live feed from the built in webcam (it shows your face) or the program crashes, you need to select a different camera. To change the camera, select the camera_main.py file, scroll to line 24, and set CAMERA_NUMBER to 0, 1, or 2. Typically I find that 0 is correct, but it has been other numbers before. Once the camera is changed, relaunch the maze_main.py file. 
 
 ### Set Maze corners
-In order for the program to know the bounds of the maze you need to select the 4 corners. To do so, click on the Corners button. Next select the top of the inside edge of each of the corners of the maze. The window should automatically close when you are finished.
+In order for the program to know the bounds of the maze you need to select the 4 corners. To do so, click on the Corners button. Next select the outside edge of each of the corners of the maze. The window should automatically close when you are finished.
 ![corners](https://github.com/Preston-Walker/SpheroMaze/assets/99163918/52f8c831-d7ac-4a68-a4b9-d16831383a3f)
 
 ### Set Camera Filters
@@ -31,12 +33,13 @@ Once the filters are set, the Maze Walls and Sphero Position buttons can be used
 ![walls](https://github.com/Preston-Walker/SpheroMaze/assets/99163918/540cd7c3-79ff-4fce-97f7-5361454f85ab)
 
 ### Connect the Sphero
-To power on a Sphero, put it in the blue shell and knock on the shell twice. Lights should turn on to indicate that the Sphero is on. Next you should open Bluetooth settings on the computer and pair the Sphero (or just ensure that it is still paired from last time). One of the Spheros will show up as Sphero-WPW and the other as Spero-GWR. Once paired, click on the button just above Orientation and select the option that matches the Sphero you just paired. You should then be able to connect it by clicking the Connect button.
+First select a Sphero and note the label on the bottom. It will be labeled WPW or GWR. To power on the Sphero, remove it from the charger and the half-shell that it charges in, put it in the blue shell and knock on the shell twice. Lights should turn on to indicate that the Sphero is on. Next you should open Bluetooth settings on the computer and pair the Sphero (or just ensure that it is still paired from last time). Once paired, click on the button just above Orientation and select the option that matches the Sphero you just paired (Sphero-WPW or Sphero-GWR). You should then be able to connect it by clicking the Connect button.
+![balls](https://github.com/Preston-Walker/SpheroMaze/assets/99163918/03faae64-19c4-4623-a359-4318e892e866)
 ![GWR](https://github.com/Preston-Walker/SpheroMaze/assets/99163918/f4763039-f05c-4e71-af6e-aefb817c4e4d)
 
 
 ### Orient the Sphero
-This should be the final step to getting everything set up. Remove the top half of the blue Sphero shell and click the Orientation button.  When you do so, one light should turn on. Spin the Sphero so that that one light points at the wall with the yellow tape. Once this is done, screw the top half onto the Sphero again.
+This should be the final step to getting everything set up. Remove the top half of the blue Sphero shell and click the Orientation button on the GUI.  When you do so, one light should turn on. Spin the Sphero so that that one light points at the wall with the yellow tape. Once this is done, screw the top half onto the Sphero again.
 ![Orientation](https://github.com/Preston-Walker/SpheroMaze/assets/99163918/b1b4dc4e-b681-4a66-8787-06542e3c0d19)
 ![yellow_tape](https://github.com/Preston-Walker/SpheroMaze/assets/99163918/3ec73846-2d09-4de6-a1c2-9938412c60ac)
 
