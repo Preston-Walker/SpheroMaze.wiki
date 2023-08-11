@@ -29,7 +29,7 @@ In order for the program to know the bounds of the maze you need to select the 4
 ![corners](https://github.com/Preston-Walker/SpheroMaze/assets/99163918/52f8c831-d7ac-4a68-a4b9-d16831383a3f)
 
 ### Set Camera Filters
-Next, the program needs to be adjusted to detect the walls, endpoint, and ball. All of these are color-based detection using a Hue, Saturation, Value scale. The filters appear in the order of Walls -> Endpoint -> Ball. For each filter, adjust the slider until the desired object(s) are white while everything else is black, then press the space bar to move to the next filter. If you are struggling with the HSV scale, there is more information on the internet.
+Next, the program needs to be adjusted to detect the walls, endpoint, and ball. All of these are color-based detection using a Hue, Saturation, Value scale. The filters appear in the order of Walls -> Endpoint -> Ball. For each filter, adjust the slider until the desired object(s) are white while everything else is black, then press the space bar to move to the next filter. If you are struggling with the HSV scale, more information can be found [here](https://github.com/Preston-Walker/SpheroMaze/wiki/HSV-Filter-Guide).
 
 Once the filters are set, the Maze Walls and Sphero Position buttons can be used to verify that everything is working. 
 ![walls](https://github.com/Preston-Walker/SpheroMaze/assets/99163918/540cd7c3-79ff-4fce-97f7-5361454f85ab)
