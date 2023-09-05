@@ -30,7 +30,7 @@ Test the camera by selecting the live feed button. If you see the maze, everythi
 
 ### Set Maze corners
 In order for the program to know the bounds of the maze you need to select the 4 corners. To do so, click on the Corners button. Next select the outside edge of each of the corners of the maze. The window should automatically close when you are finished.
-![corners](https://github.com/Preston-Walker/SpheroMaze/assets/99163918/52f8c831-d7ac-4a68-a4b9-d16831383a3f)
+![corners](https://github.com/Preston-Walker/SpheroMaze/assets/99163918/72d9dd27-f9f2-4a32-bf5f-e78ba5b2b4eb)
 
 ### Set Camera Filters
 Next, the program needs to be adjusted to detect the walls, endpoint, and ball. All of these are color-based detection using a Hue, Saturation, Value scale. The filters appear in the order of Walls -> Endpoint -> Ball. For each filter, adjust the slider until the desired object(s) are white while everything else is black, then press the space bar to move to the next filter. If you are struggling with the HSV scale, more information can be found [here](https://github.com/Preston-Walker/SpheroMaze/wiki/HSV-Filter-Guide).
