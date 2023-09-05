@@ -6,18 +6,22 @@ The Spheros must be charged in their original shells, the shells we printed are 
 ![spheros_charging](https://github.com/Preston-Walker/SpheroMaze/assets/99163918/64bbf08b-cab6-4230-a82e-11478dc052f9)
 
 
-## Step 1: Set up the maze
+## Step 1: Set up
 ### Construct the PVC camera mount. 
 Make sure the blue on the PVC is on the same side as the blue tape on the maze. Also point the blue tape on the webcam in the same direction. The screw on top of the camera fixture can be tightened to prevent the camera from moving.
 ![camera_mount](https://github.com/Preston-Walker/SpheroMaze/assets/99163918/40172860-2ea9-471b-8f46-224f6a8caad6)
 ### Place the Walls, Sphero and Endpoint in the Maze
 Make sure the red endpoint square, the blue Sphero ball, and the yellow maze walls are placed in the maze. All of these can be adjusted after the program is running, but they need to be in the box from the start to set the camera filters.
+### Log in to the demo computer
+An environment to run the program is configured for the computer tagged with EE10945. You should find a login screen for a Sphero_Maze account. The password is "sphero_maze". If the account doesn't show up, you can find it by selecting "other user" and typing "CB416-EE10945\Sphero_Maze" for the username, still using "sphero_maze" for the password.
+![sphero_login](https://github.com/Preston-Walker/SpheroMaze/assets/99163918/ae368ea9-82f4-414f-a29e-4b3e4222aee5)
+
 ### Connect the webcam
-Plug the USB cord from the webcam into the demo computer that you will be using to run the maze.
+Plug the USB cord from the webcam into the demo computer that you will be using to run the maze. A USB extender is stored with the maze and can be used to help the cord reach the computer better.
 
 ## Step 2: Configure the Program
 ### Launch the Program
-Open VS Code on the demo computer stored with the maze. Open the Sphero Maze folder and select the maze_main.py file (C:\Users\BYU Rental\Documents\GitHub\SpheroMaze\maze_main.py). Click on the arrow in the top right corner to run the python file. 
+Open VS Code on the demo computer stored with the maze. Open the Sphero Maze folder and select the maze_main.py file (C:\Users\Sphero_Maze\Documents\SpheroMaze-master\maze_main.py). Click on the arrow in the top right corner to run the python file. This should automatically activate a python environment stored in the venv folder found in the SpheroMaze-master directory.
 
 Once the GUI is opened, any additional windows that are opened can be closed by clicking on the button used to open the window. (e.g. close the Maze Walls window by clicking the Maze Walls button again)
 
@@ -48,4 +52,4 @@ This should be the final step to getting everything set up. Remove the top half 
 ## Step 3: Run the Maze
 Run the maze by pressing the Start button on the GUI. If the ball doesn't begin to move within a couple of seconds, press Stop and then Start again. After the ball solves the maze, you can press stop, move the endpoint, walls, and/or the Sphero, and then start the maze again. So long as the camera doesn't move and the lighting conditions don't change, no settings should need to be changed. 
 
-When the first Sphero runs out of battery, put it back on the charger, connect the second Sphero, and start the maze again.
+When the first Sphero runs out of battery, put it back on the charger, connect the second Sphero, and start the maze again. If the Sphero begins to struggle to solve the maze after doing well for a while, low battery is likely the issue.
