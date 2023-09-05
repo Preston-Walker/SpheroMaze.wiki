@@ -2,7 +2,8 @@
 The camera filter setting pulls up a window with 6 sliders. The first two are for hue min and max, the next two are for saturation min and max, and the final two are for value min and max. First set the sliders to make the walls appear and everything else disappear, then repeat for the endpoint, and finally the Sphero ball.
 
 ## Hue
-The Hue values are the main thing that will be different between the walls, endpoint, and Sphero. The approximate colors are listed below, it is possible that you will need to go outside of that range though. The endpoint in particular could be challenging because it can sometimes fall into the magenta category and sometimes the red category. Because red is the point at which the scale wraps around, including both categories would include all colors in the spectrum. You will likely need to either include red or magenta based on where most of the square is included.
+
+The Hue values are the main thing that will be different between the walls, endpoint, and Sphero. The approximate colors are listed below, it is possible that you will need to go outside of that range though. Red is a difficult color on a min-max HSV scale. Because of that I made an orange side for the endpoint. You can use either, but the orange one will probably work better.
 
 Angle | Color
 -- | --
