@@ -11,7 +11,7 @@ The Spheros must be charged in their original shells, the shells we printed are 
 Make sure the blue on the PVC is on the same side as the blue tape on the maze. Also point the blue tape on the webcam in the same direction. The screw on top of the camera fixture can be tightened to prevent the camera from moving.
 ![camera_mount](https://github.com/Preston-Walker/SpheroMaze/assets/99163918/40172860-2ea9-471b-8f46-224f6a8caad6)
 ### Place the Walls, Sphero and Endpoint in the Maze
-Make sure the red endpoint square, the blue Sphero ball, and the yellow maze walls are placed in the maze. All of these can be adjusted after the program is running, but they need to be in the box from the start to set the camera filters.
+Make sure the endpoint square (this can be on either the red or orange side), the blue Sphero ball, and the yellow maze walls are placed in the maze. All of these can be adjusted after the program is running, but they need to be in the box from the start to set the camera filters.
 ### Log in to the demo computer
 An environment to run the program is configured for the computer tagged with EE10945. You should find a login screen for a Sphero_Maze account. The password is "sphero_maze". If the account doesn't show up, you can find it by selecting "other user" and typing "CB416-EE10945\Sphero_Maze" for the username, still using "sphero_maze" for the password.
 ![sphero_login](https://github.com/Preston-Walker/SpheroMaze/assets/99163918/ae368ea9-82f4-414f-a29e-4b3e4222aee5)
