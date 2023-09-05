@@ -1,1 +1,1 @@
-Welcome to the SpheroMaze wiki!
+To get started, go to the [Quick Start Guide](https://github.com/Preston-Walker/SpheroMaze/wiki/Sphero-Maze-Quick-Start-Instructions) wiki page
